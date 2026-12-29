@@ -6,6 +6,22 @@ Licenciado bajo **GNU Affero General Public License v3.0 (`AGPL-3.0`)** — ver 
 
 ---
 
+## Capturas de pantalla
+
+**Modo Por archivos** — orden, rangos de páginas y rotación por documento:
+
+![Modo Por archivos](docs/screenshots/modo-archivos.png)
+
+**Modo Por páginas** — cuadrícula visual con páginas intercaladas y colores por archivo de origen:
+
+![Modo Por páginas intercaladas](docs/screenshots/modo-paginas-intercaladas.png)
+
+**Vista previa ampliada** — inspección de páginas antes de unir:
+
+![Vista previa ampliada](docs/screenshots/vista-previa.png)
+
+---
+
 ## Funciones
 
 - **Añadir 2 o más PDFs** mediante el botón **＋ Añadir PDFs** o **arrastrando y soltando** los archivos sobre la ventana.
@@ -87,6 +103,8 @@ unir-pdf/
 ├── requirements.txt           # Dependencias de la aplicación
 ├── .gitignore
 ├── .gitattributes
+├── docs/
+│   └── screenshots/           # Capturas de pantalla del README
 ├── src/
 │   ├── app.py                 # Interfaz visual (customtkinter + tkinterdnd2)
 │   ├── pdf_engine.py          # Motor PDF (PyMuPDF + Pillow)
