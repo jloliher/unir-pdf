@@ -1,0 +1,28 @@
+# Entorno virtual y caché de Python
+.venv/
+.venv-linux/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Salidas de compilación y empaquetado
+build/
+build_nuitka/
+build_linux/
+dist/
+dist_nuitka/
+dist_deb/
+releases/
+*.deb
+*.spec
+nuitka-crash-report.xml
+
+# Archivos temporales y del sistema
+.unirpdf_*.pdf
+*.log
+Thumbs.db
+.DS_Store
+
+# Icono (se conserva app_icon.ico si quieres, o puedes regenerarlo con make_icon.py)
+# app_icon.ico

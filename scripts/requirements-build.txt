@@ -1,0 +1,4 @@
+# Dependencias opcionales para compilar en Windows con Nuitka
+nuitka>=2.0.0
+ordered-set>=4.1.0
+zstandard>=0.22.0
